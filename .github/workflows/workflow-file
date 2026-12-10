@@ -1,0 +1,17 @@
+name: basic-testfile
+on: push
+jobs:
+    job-01:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Get/download code
+              uses: actions/checkout@v7
+            - name: Installing nodeJS
+              uses: actions/setup-node@v7
+              with: 
+                node-version: 24
+            - name: install dependencies
+              run: npm ci
+            - name: run tests
+              run: npm test 
+              

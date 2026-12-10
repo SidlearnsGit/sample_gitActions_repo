@@ -15,6 +15,7 @@ jobs:
             - name: run tests
               run: npm test 
     deployment-job:
+        needs: job-01
         runs-on: ubuntu-latest
         steps:
             - name: Get/download code

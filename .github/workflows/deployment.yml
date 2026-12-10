@@ -1,5 +1,5 @@
 name: basic-testfile
-on: push
+on: [ push, workflow_dispatch ]
 jobs:
     job-01:
         runs-on: ubuntu-latest

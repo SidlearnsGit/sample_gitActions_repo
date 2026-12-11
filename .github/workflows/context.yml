@@ -1,0 +1,8 @@
+name: context and expressions workflow
+on: workflow_dispatch
+jobs: 
+    context_job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: syntax for this concept.
+              run: echo "${toJSON{ github }}"

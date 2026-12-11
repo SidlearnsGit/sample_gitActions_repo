@@ -1,4 +1,4 @@
-name: context and expressions workflow
+name: context-and-expressions-workflow
 on: workflow_dispatch
 jobs: 
     context_job:
